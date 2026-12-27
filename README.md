@@ -8,7 +8,7 @@ A pink desktop calculator built with Python and PyQt5.
 
 - Add, subtract, multiply, and divide, with decimals and parentheses
 - Click the buttons, or type and press Enter
-- Shows `ERROR` for invalid input
+- Shows `ERROR` for invalid input and for dividing by zero
 
 ## Built with
 
@@ -20,7 +20,3 @@ Python, PyQt5, Qt Designer
 pip install -r requirements.txt
 python main.py
 ```
-
-## To do
-
-- [ ] Show an error when dividing by zero (it shows 0 now)

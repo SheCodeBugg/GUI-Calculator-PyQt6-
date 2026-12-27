@@ -55,7 +55,7 @@ class PrettyCalculator(QWidget):
             self._clearDisplay()
             current_text = ""
 
-        if current_text == "0" and subExpression.isdigit():
+        if current_text == "0" and (subExpression.isdigit() or subExpression == "("):
             self.setDisplayText(subExpression)
         elif current_text == "0" and subExpression == "00":
             self.setDisplayText("0")
@@ -70,8 +70,6 @@ class PrettyCalculator(QWidget):
         try: 
             result = str(eval(expression, {"__builtins__": {}}, {}))
             self.setDisplayText(result)
-        except ZeroDivisionError:
-            self.setDisplayText("0")
         except Exception:
             self.setDisplayText(ERROR_MSG)
 
